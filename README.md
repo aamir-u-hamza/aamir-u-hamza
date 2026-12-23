@@ -1,8 +1,8 @@
 # Hi, I'm Aamir 👋
 
-**AI automation engineer moving into DevOps.** I build AI agents and automations that businesses actually use: n8n and Claude workflows, Copilot Studio agents and Power Platform solutions. Every one of them needed somewhere reliable to run, and that led me to DevOps.
+**AI automation engineer / DevOps Engineer.** I build AI agents and automations that businesses actually use: n8n and Claude workflows, Copilot Studio agents and Power Platform solutions. Every one of them needed somewhere reliable to run, and that led me to DevOps.
 
-**Automation is my background. Infrastructure is my next build.**
+**Automation is my background. Infrastructure is the future.**
 
 ## 🚀 Try my live apps
 
